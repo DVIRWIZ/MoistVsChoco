@@ -1,4 +1,4 @@
-// Power Duel Game Logic
+// Moist vs Choco Game Logic
 
 const canvas = document.getElementById('gameCanvas');
 const ctx = canvas.getContext('2d');
