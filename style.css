@@ -1,0 +1,39 @@
+/* Dark theme styling for Power Duel */
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 20px 0;
+    font-size: 2.5em;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+#gameCanvas {
+    border: 2px solid #333;
+    background-color: #000;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+.controls {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.controls p {
+    margin: 5px 0;
+} 
